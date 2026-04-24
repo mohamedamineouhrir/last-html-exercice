@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign Up</title>
+  </head>
+  <body>
+    <header>
+      <!--! header -->
+      <div>
+        <!--! logo -->
+        <img
+          src="img/arraylogo.png"
+          alt="headerlogo"
+          width="100"
+          align="left"
+        />
+      </div>
+      <nav align="right">
+        <!--! nav -->
+        <a href="index.html">Home</a>
+        <a href="blog.html">Blog</a>
+        <a href="signup.html">Sign Up</a>
+      </nav>
+    </header>
+    <main>
+      <section>
+        <br />
+        <br />
+        <br />
+        <fieldset width="20%" align="center">
+          <!--! fieldset1 -->
+          <legend>Personal Information</legend>
+          <!--! bottom is name -->
+          <tr>
+            <td>Full name</td>
+
+            <input type="name" />
+          </tr>
+          <br />
+          <!--! bottom is email -->
+          <tr>
+            <td>Email</td>
+
+            <input type="email" />
+          </tr>
+          <br />
+          <!--! bottom is password -->
+          <tr>
+            <td>Password</td>
+
+            <input type="password" />
+          </tr>
+          <br />
+          <!--! bottom is age -->
+          <tr>
+            <td>Age</td>
+            <input type="numbers" />
+          </tr>
+          <br />
+          <!--! bottom is date of birth -->
+          <tr>
+            <td>Date of Birth</td>
+            <input type="date" />
+          </tr>
+          <br />
+        </fieldset>
+        <fieldset align="center">
+          <!--! fieldset2 -->
+          <legend>Gender</legend>
+          <!--! gender -->
+          <td>Male</td>
+          <input type="radio" />
+          <td>Female</td>
+          <input type="radio" />
+          <td>Other</td>
+          <input type="radio" />
+        </fieldset>
+        <fieldset align="center">
+          <!--! fieldset3 -->
+          <legend>Check Words That Describe You The Best</legend>
+          <!--! personality traits -->
+          <input type="checkbox" name="Patient" id="Patient" />
+          <td>Patient</td>
+          <input type="checkbox" name="Passionate" id="Passionate" />
+          <td>Passionate</td>
+          <input type="checkbox" name="Hardworking" id="Hardworking" />
+          <td>Hard Working</td>
+          <input type="checkbox" name="curious" id="curious" />
+          <td>Curious</td>
+          <input type="checkbox" name="adabtable" id="adabtable" />
+          <td>Adabtable</td>
+        </fieldset>
+        <fieldset align="center">
+          <!--! fieldset4 -->
+          <legend>Country</legend>
+          <!--! country options -->
+          <label for="country">Your Country:</label>
+          <select id="country" name="country">
+            <option value="morocco">Morocco</option>
+            <option value="spain">Spain</option>
+            <option value="france">France</option>
+            <option value="Portugal">Portugal</option>
+            <option value="Germany">Germany</option>
+            <option value="Belgium">Belgium</option>
+          </select>
+        </fieldset>
+        <fieldset align="center">
+          <!--! fieldset5 -->
+          <legend>Preferences</legend>
+          <!--! motifications -->
+          <label for="notifications">Do You Want to Recieve Emails?</label>
+          <input type="radio" />
+          <td>Yes</td>
+          <input type="radio" />
+          <td>No</td>
+          <br />
+          <br />
+          <label for="experience"
+            >Have You Ever Tried Any Business Coaching Program?
+          </label>
+          <!--! tried coaching program options -->
+          <select id="experience" name="experience">
+            <option value="yes">Yes!</option>
+            <option value="quit">Yes but I didn't finish it.</option>
+            <option value="no">
+              No, I never had any experience with business coaching.
+            </option>
+          </select>
+        </fieldset>
+        <fieldset align="center">
+          <!--! fieldset6 -->
+          <legend>Statment of Purpose</legend>
+          <textarea name="textarea" id="textarea"></textarea>
+        </fieldset>
+        <fieldset align="center">
+          <!--! fieldset7 -->
+          <legend>Upload Profile Picture</legend>
+          <input type="file" />
+        </fieldset>
+        <br />
+        <div align="center">
+          <!--! submit buttons -->
+          <input type="button" value="Sign Up" />
+          <input type="button" value="Go Back" />
+        </div>
+      </section>
+    </main>
+    <footer>
+      <!--! footer -->
+      <h3 align="right">Back to <a href="index.html">Home</a></h3>
+    </footer>
+  </body>
+</html>
